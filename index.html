@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
+<link rel="stylesheet" href="portfolio.css">
+<title>CVHNupsXD — Portfolio</title>
+</head>
+
+<body class="bg-gray-900 text-white">
+
+<div id="background-grid"></div>  
+<div id="sphere"></div>
+
+<!-- LOADING SCREEN -->
+<div id="loading-screen">
+  <div class="absolute w-48 h-48 bg-white/20 rounded-full animate-[haloPulse_2.6s_ease-in-out_infinite]"></div>
+
+  <div class="relative w-32 h-32 mb-10">
+    <div class="absolute inset-0 rounded-full border-4 border-white/20 border-t-white animate-[ringSpin_1.35s_linear_infinite]"></div>
+    <div class="absolute inset-6 rounded-full border-4 border-white/80 animate-[waveScale_2.4s_ease-in-out_infinite]"></div>
+  </div>
+
+  <p class="text-3xl font-light">Please Wait <span class="dot-anim"></span></p>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="site" class="opacity-0">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 left-0 right-0 bg-gray-800/60 backdrop-blur-lg shadow z-50 p-4 flex justify-between">
+    <p class="text-xl font-bold">CVHNupsXD</p>
+  </nav>
+
+  <!-- HERO -->
+  <header class="pt-40 pb-32 text-center">
+    <h2 id="hero-title" class="text-6xl font-extrabold opacity-0">
+  Hello, I'm <span id="typed-name" class="typing"></span>
+  </h2>
+    <p id="hero-sub" class="text-xl mt-6 max-w-3xl mx-auto opacity-0">
+      A passionate developer exploring Linux, React and Tailwind CSS. Currently pursuing a degree in Software Engineering at FPT University.
+    </p>
+  </header>
+</div>
+</body>
+<script src="portfolio.js"></script>
+</html>
